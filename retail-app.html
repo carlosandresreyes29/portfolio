@@ -144,6 +144,41 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="mt-5">
+                    <h3 class="subsection-title">Purchase &amp; return funnel — friction at the drop-off points</h3>
+                    <p class="subsection-description mb-4">
+                        Laid out as a funnel, the journey reads as four stages — and the friction clustered exactly where users were closest to converting or coming back.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 01</p>
+                            <p class="mt-node-title">Browse / Product</p>
+                            <p class="mt-node-sub">Cluttered screens made products hard to scan and compare.</p>
+                        </div>
+                        <span class="mt-link-char align-self-center">→</span>
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 02</p>
+                            <p class="mt-node-title">Cart</p>
+                            <p class="mt-node-sub">Low mobile readability — small text and tight targets on the phone.</p>
+                        </div>
+                        <span class="mt-link-char align-self-center">→</span>
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 03</p>
+                            <p class="mt-node-title">Checkout / Confirmation</p>
+                            <p class="mt-node-sub">Unclear next steps made customers hesitate before confirming.</p>
+                        </div>
+                        <span class="mt-link-char align-self-center">→</span>
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 04</p>
+                            <p class="mt-node-title">Return &amp; Tracking</p>
+                            <p class="mt-node-sub">An unclear return status made people drop off instead of coming back.</p>
+                        </div>
+                    </div>
+                    <p class="subsection-description mb-0">
+                        Cluttered screens, low mobile readability and unclear next steps were the friction signals observed at these critical drop-off points — causing users to hesitate or abandon instead of completing the purchase or the return.
+                    </p>
+                </div>
                 <p class="subsection-description mt-4 mb-0">How I set myself up to solve it: understand the users and validate the flows first (section 2), then deliver the redesign as a scalable hi-fi system (section 3).</p>
             </div>
         </section>
@@ -226,6 +261,18 @@
                     <p class="subsection-description mb-4">
                         In the UI those principles become concrete decisions: the tokenized design system drives every color, type size and spacing step, so the WCAG-compliant contrast and font sizes are enforced consistently across screens instead of being patched screen by screen. Motion cues are reserved for complex interactions, giving users a predictable visual signal of what just happened. For handoff, that means development inherits a single source of truth for styles and states, keeping the build aligned with the approved design.
                     </p>
+                    <div class="mt-5">
+                        <h3 class="subsection-title">Critical states &amp; edge cases</h3>
+                        <p class="subsection-description mb-2">
+                            High-stakes moments — paying, waiting, recovering from an error — are where trust is won or lost, so every critical state was designed with a clear way forward:
+                        </p>
+                        <ul class="subsection-description mb-0">
+                            <li class="mb-2">Payment and validation errors appear inline at the field that failed, with the customer's input preserved — nobody has to start the checkout over.</li>
+                            <li class="mb-2">Empty states — empty cart, no orders yet, returns in progress — explain what belongs there and the next action to take.</li>
+                            <li class="mb-2">Loading states give constant feedback on slow networks, so a wait never reads as a failure.</li>
+                            <li class="mb-2">Every dead end carries a clear recovery path back into the flow, so users never lose their cart or get stranded mid-return.</li>
+                        </ul>
+                    </div>
                     <div class="row g-4">
                         <div class="col-md-12">
                             <img src="assets/img/ra-007.png" alt="Hi-Fi solution screens for the redesigned purchase and return flows" class="img-fluid">
@@ -278,7 +325,7 @@
                         <div class="cs-outputs">
                             <h3 class="cs-outputs-chip">Impact</h3>
                             <p class="section-text">
-                            The redesigned app dramatically improved user satisfaction and business performance. Post-launch metrics showed increased conversion rates, reduced cart abandonment, higher NPS scores, and significantly fewer support tickets. The new design system also reduced design-to-development handoff time by over 40%.
+                            The redesigned purchase and return flows improved conversion while lowering cart abandonment and support tickets, backed by a tokenized design system that streamlined handoff. Post-launch KPIs tracked included stage completion across browse, cart, checkout, and returns, drop-off rates, return flow smoothness, and NPS (Net Promoter Score).
                             </p>
                         </div>
                     </div>

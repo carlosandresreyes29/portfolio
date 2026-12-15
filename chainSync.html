@@ -114,7 +114,7 @@
                     <div class="col-lg-4">
                         <div class="cs-problem-card">
                             <h3 class="cs-problem-label">What I observed</h3>
-                            <p class="cs-problem-text">Compliance officers re-typed the same company data on every certificate and hunted for required fields buried in the middle of a single, unstructured form.</p>
+                            <p class="cs-problem-text">Compliance users re-typed the same company data on every certificate and hunted for required fields buried in the middle of a single, unstructured form.</p>
                         </div>
                     </div>
                     <div class="col-lg-4">
@@ -129,6 +129,41 @@
                             <p class="cs-problem-text">If the flat form is restructured into a guided path that surfaces only the fields each step needs, users will complete certificate issuance with less friction and fewer entry errors — without breaking SLDS.</p>
                         </div>
                     </div>
+                </div>
+
+                <div class="mt-5">
+                    <h3 class="subsection-title">Certificate issuance funnel — friction signals</h3>
+                    <p class="subsection-description mb-4">
+                        Issuance should read as a clean sequence — company data, products, documentation, then a final check before issue. On the flat form it collapsed into a single screen, so users faced all 30+ fields at once and the friction showed up at every point where the journey should have moved forward.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 01</p>
+                            <p class="mt-node-title">General Information</p>
+                            <p class="mt-node-sub">The same company data re-typed by hand on every certificate.</p>
+                        </div>
+                        <span class="mt-link-char align-self-center">→</span>
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 02</p>
+                            <p class="mt-node-title">Manage TC Products</p>
+                            <p class="mt-node-sub">One long scroll — focus dropped as required fields sat buried mid-form.</p>
+                        </div>
+                        <span class="mt-link-char align-self-center">→</span>
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 03</p>
+                            <p class="mt-node-title">Documentation &amp; Declarations</p>
+                            <p class="mt-node-sub">Mandatory compliance fields competed for attention in the flat list.</p>
+                        </div>
+                        <span class="mt-link-char align-self-center">→</span>
+                        <div class="mt-node" style="flex: 1 1 200px;">
+                            <p class="mt-node-label">Stage 04</p>
+                            <p class="mt-node-title">Review &amp; submit</p>
+                            <p class="mt-node-sub">Validation errors surfaced late, sending users back through the form.</p>
+                        </div>
+                    </div>
+                    <p class="subsection-description mb-0">
+                        Facing 30+ flat fields at once produced three friction signals: repeated manual data entry, loss of focus, and frequent validation errors on mandatory fields — the evidence that shaped the guided 3-step wizard in Stage 2.
+                    </p>
                 </div>
                 <p class="subsection-description mt-4 mb-0">How I set myself up to solve it: map the end-to-end journey first (Stage 1), then design the hierarchy (Stage 2) and validate it with stakeholders in the same week (Stage 3).</p>
             </div>
@@ -386,6 +421,15 @@
                         <strong>Rapid Sprint Validation:</strong> Conducted an end-of-week design review with key stakeholders. Secured instant sign-off on the 3-step certificate issuance flow by proving zero friction in data validation.
                     </div>
                 </div>
+
+                <div class="mt-5">
+                    <h3 class="subsection-title">Edge cases &amp; validation rules</h3>
+                    <ul class="subsection-description">
+                        <li>Incomplete or inconsistent fields are caught per step — each wizard step checks its own data before it lets the officer move on, so partial or mismatched values never travel forward.</li>
+                        <li>Clear inline error messages point at the exact field and say what is missing, instead of a generic failure after submission.</li>
+                        <li>Intermediate saved and review states keep progress between steps and hold each certificate in review until the officer confirms the final submission.</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
@@ -427,7 +471,7 @@
                         <div class="cs-outputs">
                             <h3 class="cs-outputs-chip">Impact</h3>
                             <p class="section-text">
-                            My design, delivered from concept to flow in one week, provided a seamless UX for a complex task. By breaking the flow into logical steps and adhering to SLDS, my solution reduced cognitive load and minimized data-entry errors, enabling organizations to reliably track sustainable material claims.
+                            Delivered from concept to flow in one week within SLDS, the 3-step wizard cut simultaneous fields from a 30+ flat list to only what each step requires while catching errors inline before rework. Post-launch KPIs to track are stage completion rate, issuance time, and step-level error rate to pinpoint friction early.
                             </p>
                         </div>
                     </div>
