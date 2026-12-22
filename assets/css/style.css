@@ -489,7 +489,7 @@ p {
 .project-hero-year {
     font-size: 14px;
     font-weight: 500;
-    color: var(--color-text-medium);
+    color: var(--color-dark-blue);
 }
 
 .project-description {
@@ -2008,4 +2008,16 @@ body {
     .cs-rail-card { flex-direction: column; align-items: flex-start; gap: 16px; }
     .cs-pin { width: 22px; height: 22px; }
     .cs-pin span { font-size: 10px; }
+}
+/* ============================================
+   Keyboard Focus Indicator (WCAG 2.4.7 / 1.4.11)
+   Double ring: dark-blue outline visible on beige/white,
+   white halo visible on dark-blue surfaces.
+   ============================================ */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid var(--color-dark-blue);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 6px var(--color-white);
 }

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-labelledby="afTitle afDesc">
+  <title id="afTitle">AutoFlow ADS mark</title>
+  <desc id="afDesc">Neutral geometric mark: three linked nodes inside a rounded frame above the words AutoFlow ADS.</desc>
+  <rect width="720" height="560" fill="#f7e8d1"/>
+  <rect x="40" y="40" width="640" height="480" rx="16" fill="#ffffff" stroke="#202c53" stroke-opacity="0.14"/>
+  <g stroke="#202c53" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M270 200 H 360"/>
+    <path d="M400 200 H 490"/>
+    <path d="M360 232 V 300 H 360"/>
+    <path d="M360 300 H 450"/>
+  </g>
+  <g fill="#202c53">
+    <rect x="200" y="164" width="72" height="72" rx="12"/>
+    <rect x="330" y="164" width="72" height="72" rx="12"/>
+    <rect x="460" y="164" width="72" height="72" rx="12"/>
+    <rect x="324" y="266" width="72" height="72" rx="12"/>
+    <rect x="454" y="266" width="72" height="72" rx="12"/>
+  </g>
+  <g fill="#edc78f">
+    <circle cx="236" cy="200" r="13"/>
+    <circle cx="366" cy="200" r="13"/>
+    <circle cx="496" cy="200" r="13"/>
+    <circle cx="360" cy="302" r="13"/>
+    <circle cx="490" cy="302" r="13"/>
+  </g>
+  <text x="360" y="430" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="46" font-weight="800" fill="#202c53">AutoFlow</text>
+  <text x="360" y="478" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="8" fill="#523e21">ADS</text>
+</svg>

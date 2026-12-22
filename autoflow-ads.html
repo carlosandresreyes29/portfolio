@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoFlow ADS Project | Carlos Andrés Reyes</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Inter:wght@400;500&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:ital,wght@0,400;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+    <link rel="shortcut icon" href="assets/favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="assets/favicon/site.webmanifest">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XY3TN9X7HS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XY3TN9X7HS');
+</script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-dark-blue sticky-top">
+        <div class="container-custom">
+            <nav class="navbar navbar-expand-lg navbar-dark py-3">
+                <div class="container-fluid px-0">
+                    <a class="navbar-brand" href="index.html">
+                        <div class="brand-text">
+                            <h1 class="brand-name mb-0">Carlos Andrés Reyes</h1>
+                            <p class="brand-subtitle mb-0">Senior UX/UI designer</p>
+                        </div>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="bg-beige">
+        <!-- Back Link -->
+        <div class="container-custom">
+            <div class="back-link">
+                <a href="index.html#work">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" class="back-arrow">
+                        <path d="M9.879 9L6.1665 5.2875L7.227 4.227L12 9L7.227 13.773L6.1665 12.7125L9.879 9Z" fill="#523E21"/>
+                    </svg>
+                    Back
+                </a>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero-image-section">
+            <div class="container-custom">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="project-badge mb-3">
+                             <span>Case recreated for confidentiality reasons. The product, data, and findings are fictional; the process and my contribution reflect actual experience.</span>
+                        </div>
+                        
+                        <div class="project-badge mb-3">
+                            <i class="fas fa-desktop"></i>
+                            <span>Web App &middot; Enterprise Design System</span>
+                        </div>
+                        <h1 class="project-hero-title mb-2">AutoFlow ADS</h1>
+                        <p class="project-hero-year mb-4">2026</p>
+                        
+                        <div class="project-description">
+                            <p>An anonymized enterprise Agentic Design System (ADS) that accelerates flow definition and shortens validation cycles by translating structured business rules and analyst briefs into accessible, production-grade UI journeys.</p>
+                            
+                            <p class="mt-3"><strong>Role</strong></p>
+                            <p>As UX/UI Designer and end-to-end owner of the ADS, I established the foundational design tokens, governed the component architecture, and directed the automated delivery pipeline&mdash;partnering directly with Business Analysts and product leaders to translate complex business rules into accessible, high-velocity digital solutions.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="position-relative">                            
+                            <div class="position-relative">
+                                <img src="assets/img/af-001.png" alt="AutoFlow ADS" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 1: Problem & Hypothesis -->
+        <section class="py-5" id="design-problem">
+            <div class="container-custom">
+                <h2 class="section-stage-title mb-5">1. Problem &amp; Hypothesis</h2>
+
+                <div class="row align-items-start g-5 mb-5">
+                    <div class="col-lg-6">
+                        <p class="subsection-description">Refining enterprise flows historically required endless alignment loops and fragmented negotiations across teams. Unstandardized requests created severe bottlenecks, forcing designers to decode business logic from scratch before delivering screens and stalling time to market.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="subsection-description">The work sat between Business Analysts, product leaders and engineering: every request arrived in a different shape, so the same questions about intent, states and rules were re-opened for each flow instead of being settled once.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="cs-problem-card">
+                            <h3 class="cs-problem-label">What was asked vs. what I saw</h3>
+                            <p class="cs-problem-text">Stakeholders wanted faster screen generation and shorter review cycles. What actually caused bottlenecks was unstandardized brief inputs, missing edge-case states, and fragmented alignment before design even started.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="cs-problem-card cs-problem-card-hypo">
+                            <h3 class="cs-problem-label">Hypothesis</h3>
+                            <p class="cs-problem-text">If raw briefs are structured under explicit governance rules and mapped to an audited token and component system (WCAG 2.2), teams can automate repetitive scaffolding while keeping human UX judgment on hierarchy, edge cases, and handoff quality.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 2: Solution -->
+        <section class="py-5">
+            <div class="container-custom">
+                <h2 class="section-stage-title mb-5">2. Solution</h2>
+
+                <div class="row align-items-start g-5 mb-5">
+                    <div class="col-lg-6">
+                        <h3 class="subsection-title">A. Design Foundations &amp; Token Architecture</h3>
+                        <p class="subsection-description">
+                            Translated enterprise brand guidelines into a unified token system (color, typography, spatial scales) and established strict component governance rules before generating screens&mdash;preventing visual inconsistencies under automated conditions.
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="subsection-description">
+                            Every primitive had a single owner and a documented decision path: semantic aliases, not raw values, were exposed to the pipeline, so an agent could only compose what the system already allowed. Defining these boundaries up front is what kept automated output on-brand and on-spec.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Design System & Accessibility Spec -->
+                <div class="row mb-5">
+                    <div class="col-12">
+                        <span class="mt-tag mt-tag-flush">AutoFlow Design System &amp; Accessibility Spec</span>
+                        <p class="subsection-description mb-4">
+                            Every token in the system was audited before shipping: contrast ratios were computed against WCAG 2.2, component states were documented in full, and the type scale was locked to a two-font pairing that keeps long-form reading predictable across generated journeys.
+                        </p>
+<div class="position-relative">
+                                <img src="assets/img/af-002.png" alt="Tokens example" class="img-fluid">
+                            </div>
+
+                      
+                    </div>
+                </div>
+
+                <!-- B. Journey Validation -->
+                <div class="row align-items-start g-5 mb-5">
+                    <div class="col-lg-6">
+                        <h3 class="subsection-title">B. Journey Validation (UX)</h3>
+                        <p class="subsection-description">
+                            Before initiating screen generation, ran pre-design validation sessions with Business Analysts to clarify core user intents, edge cases, and critical states (empty, pending, overdue, error). This proactive alignment guaranteed that wireframes solved real user friction rather than merely reproducing literal brief requirements.
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="subsection-description">
+                            Those sessions produced a short, checkable artifact: for each step, the intended outcome, the state the screen must render when data is missing or late, and the recovery path when an action fails. Generation only started once that checklist was agreed.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="position-relative">
+                                <img src="assets/img/af-003.png" alt="Tokens example" class="img-fluid">
+                            </div>
+                            <br>
+
+                <!-- Critical states panel -->
+              
+
+                <!-- C. A New Way to Define Flows -->
+                <div class="row align-items-start g-5 mb-5">
+                    <div class="col-lg-6">
+                        <h3 class="subsection-title">C. A New Way to Define Flows (Brief as Input)</h3>
+                        <p class="subsection-description">
+                            Changed the methodology so Business Analysts draft briefs with Claude following a common structure that captures the flow, its states, and its business rules. The brief stopped being a negotiation document and became the structured input the ADS builds from.
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="subsection-description">
+                            The shared template asks for what the team already argues about: intent per step, states, business rules, and what must never happen. Review moved upstream into the draft, so the conversation happens once, on the page, instead of in three rounds of screen feedback.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="position-relative">
+                                <img src="assets/img/af-004.png" alt="Tokens example" class="img-fluid">
+                            </div>
+                            <br>
+
+                <!-- Friction vs. Solution (Before / After) -->
+              
+
+                <!-- D. The Delivery Pipeline -->
+                <div class="row mb-5">
+                    <div class="col-12">
+                        <span class="mt-tag mt-tag-flush">D. The Delivery Pipeline</span>
+                        <p class="subsection-description mb-4">
+                            At delivery speed: AI keeps the control once output is validated by the business, reviewed by stakeholders, and audited for accessibility. The pipeline below is the sequence that makes that claim checkable rather than aspirational.
+                        </p>
+
+                        <div class="sl-flow" style="padding: 0;">
+
+                            <!-- Step 1 · Structured Brief -->
+                            <div class="sl-step sl-step-1">
+                                <span class="sl-pill">Step 1</span>
+                                <p class="sl-label">Structured Brief</p>
+                                <p class="sl-heading">Business input</p>
+                                <div class="sl-quote">
+                                    <p class="sl-quote-text">&ldquo;Flow, states and business rules captured in the shared template by the Business Analyst.&rdquo;</p>
+                                </div>
+                                <p class="sl-caption">Drafted with Claude &middot; intent, edge cases and critical states included</p>
+                            </div>
+
+                            <div class="sl-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+
+                            <!-- Step 2 · Governed ADS Engine -->
+                            <div class="sl-step sl-step-2">
+                                <span class="sl-pill">Step 2</span>
+                                <p class="sl-label">Governed ADS Engine</p>
+                                <p class="sl-heading">Controlled build</p>
+                                <div class="sl-engine">
+                                    <div class="sl-eng-item">
+                                        <i class="fa-solid fa-layer-group sl-eng-icon" aria-hidden="true"></i>
+                                        <p class="sl-eng-text">Maps the brief to audited tokens and components</p>
+                                    </div>
+                                    <div class="sl-eng-item">
+                                        <i class="fa-solid fa-shield-halved sl-eng-icon" aria-hidden="true"></i>
+                                        <p class="sl-eng-text">Applies governance rules and WCAG 2.2 checks</p>
+                                    </div>
+                                    <div class="sl-eng-item">
+                                        <i class="fa-solid fa-user-check sl-eng-icon" aria-hidden="true"></i>
+                                        <p class="sl-eng-text">Keeps human UX judgment on hierarchy and edge cases</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="sl-arrow sl-arrow-2" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+
+                            <!-- Step 3 · Audited UI Handoff -->
+                            <div class="sl-step sl-step-3">
+                                <span class="sl-pill">Step 3</span>
+                                <p class="sl-label">Audited UI Handoff</p>
+                                <p class="sl-heading">Validated output</p>
+                                <div class="sl-output">
+                                    <p class="sl-output-kicker">Reviewed &middot; Business + Stakeholders</p>
+                                    <p class="sl-output-title">Accessible UI journey</p>
+                                    <div class="sl-output-pill">
+                                        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                                        <span>WCAG 2.2 audited &middot; ready for engineering</span>
+                                    </div>
+                                </div>
+                                <p class="sl-caption">Business validation &rarr; stakeholder review &rarr; accessibility audit</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Challenge Section -->
+        <section class="challenge-section">
+            <div class="container-custom">
+                <h2 class="section-heading">Challenge</h2>
+                <p class="section-text text-left mx-auto" style="max-width: 1148px;">
+                    Maintaining pipeline velocity and strict confidentiality without sacrificing clarity, human oversight, or accessibility across complex enterprise workflows.
+                </p>
+            </div>
+        </section>
+
+        <!-- Impact & Final Outputs Section (unified closing) -->
+        <section class="py-5" id="impact-outputs">
+            <div class="container-custom">
+                <h2 class="section-heading">Impact &amp; final outputs</h2>
+
+                <!-- End-to-end story + what was delivered -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-6">
+                        <div class="cs-outputs">
+                            <p class="cs-outputs-chip">Context &amp; constraint &rarr; Decision &rarr; Result</p>
+                            <div class="cs-trace">
+                                <p class="cs-trace-step"><span class="mt-tag mt-tag-flush">Context &amp; constraint</span> An enterprise design environment with fragmented briefs, unstandardized requests, and strict confidentiality rules.</p>
+                                <p class="cs-trace-step"><span class="mt-tag mt-tag-flush">Decision</span> A governed Agentic Design System combining structured brief inputs, audited tokens, and pre-design journey validation.</p>
+                                <p class="cs-trace-step"><span class="mt-tag mt-tag-flush">Result</span> Consistent, WCAG 2.2-checked handoff packages ready for stakeholder review and development, with internal metrics reserved for private interviews.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="cs-outputs">
+                            <p class="cs-outputs-chip">Delivered handoff package</p>
+                            <ul class="cs-outputs-list">
+                                <li><i class="fas fa-check"></i> Foundational design tokens and theme primitives</li>
+                                <li><i class="fas fa-check"></i> Strict component governance and WCAG 2.2 accessibility spec</li>
+                                <li><i class="fas fa-check"></i> Pre-design journey validation and edge-case state documentation (empty, pending, overdue, error)</li>
+                                <li><i class="fas fa-check"></i> Structured brief-as-input template for Business Analysts</li>
+                                <li><i class="fas fa-check"></i> Governed delivery pipeline checklist for engineering and QA</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Effect + lessons -->
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="cs-outputs">
+                            <h3 class="cs-outputs-chip">Impact</h3>
+                            <ul class="section-text">
+                            <li class="mb-2"><strong>Accelerated Time-to-Validation:</strong> Shortened loops from initial request to approved flows by standardizing requirements and automating screen assembly.</li>
+                            <li class="mb-2"><strong>Compounding Operational Efficiency:</strong> Reduced production effort across subsequent flows through token reuse and governed agent prompts.</li>
+                            <li class="mb-2"><strong>Zero-Defect Accessibility Handoff:</strong> Identified and resolved WCAG compliance defects prior to stakeholder review, delivering consistent, production-ready handoffs to development.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="cs-outputs">
+                            <h3 class="cs-outputs-chip">Learnings</h3>
+                            <p class="section-text">
+                            True delivery velocity is never achieved by rushing execution; it is unlocked by codifying clarity into the system upfront. An agentic workflow demands deliberate precision, explicit inputs, and uncompromising governance. While AI lends speed, modern cross-functional leadership, disciplined craftsmanship, and deep human empathy ensure the final product remains viable, scalable, and inclusive.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <section class="py-5">
+            <div class="container-custom">
+                <div class="d-flex justify-content-end gap-3 flex-wrap">
+                    <a href="#" class="btn-secondary-custom back-to-top">Back to top</a>
+                    <a href="neurosync.html" class="btn-primary-custom">See next project</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark-blue">
+        <div class="container-custom">
+            <div class="py-5">
+                <h2 class="footer-title">Let's connect.</h2>
+                <div class="footer-content mt-4">
+                    <p class="footer-text">I'm currently based in Bogotá, working with teams worldwide.</p>
+                    <p class="footer-highlight">Always happy to chat about your next big idea.</p>
+                </div>
+                <div class="footer-links mt-4">
+                    <a href="https://www.linkedin.com/in/carlosandresreyes" target="_blank" class="footer-link">
+                        Find me on LinkedIn
+                    </a>
+                    <a href="https://www.linkedin.com/in/carlosandresreyes" target="_blank" class="footer-icon" aria-label="Find me on LinkedIn">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
